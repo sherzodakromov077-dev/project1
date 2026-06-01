@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Playwrite NZ Guides", cursive;
+}
+header {
+  margin: 0;
+  padding: 20px 0px;
+}
+.contier {
+  margin: 0 auto;
+  max-width: 1200px;
+  width: 100%;
+}
+.navbar {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.nav-ul li {
+  list-style: none;
+}
+.nav-ul li a {
+  text-decoration: none;
+  color: #2f2f2f;
+}
+.hero-wapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.hero-contier {
+  max-width: 550px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+.hero-contier h1 {
+  font-size: 55px;
+  font-weight: bold;
+  color: #2f2f2f;
+}
+.hero-contier p {
+  font-size: 16px;
+  font-weight: normal;
+  color: #666666;
+  line-height: 28px;
+}
+.btn {
+  width: 120px;
+  background-color: #e55;
+  padding: 16px 20px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+}
+.hero-text {
+  margin-left: 30px;
+  max-width: 550px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+h2 {
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+span {
+  color: #e5533d;
+}
+.contier {
+  margin-top: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contier h3 {
+  margin-top: 5px;
+  color: #ffff;
+}
+.contier p {
+  margin-top: 2px;
+}
+.card8 {
+  margin: 15px;
+  padding: 30px 20px 30px 20px;
+  display: inline-block;
+  background-color: #e5533d;
+}
+.card20 p {
+  color: #fff;
+}
+.card10 {
+  padding: 12px;
+  display: inline-block;
+  margin-top: 90px;
+  text-align: center;
+  border: 2px solid #e5533d;
+}
+.card {
+  margin: 20px;
+  display: inline-block;
+  margin-top: 90px;
+  text-align: center;
+}
+.card11 {
+  text-align: center;
+}
+.card12 {
+  text-align: center;
+}
+.card13 {
+  margin: 20px;
+  margin-top: 70px;
+  padding: 32px;
+  border-radius: 8px;
+  display: inline-block;
+  text-align: center;
+  background-color: #e5533d;
+}
+.card14 {
+  text-align: center;
+}
+.card15 {
+  text-align: center;
+}
+.card16 {
+  text-align: center;
+}
+.card18 {
+  padding: 32px;
+  border-radius: 8px;
+  display: inline-block;
+  text-align: center;
+}
+.card17 {
+  text-align: center;
+}
+.card21 {
+  margin-left: 300px;
+}
+footer {
+  background-color: #e5533d;
+  padding: 40px 0px 20px 0px;
+}
+
+.footer-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-content {
+  display: flex;
+  gap: 27px;
+  justify-content: space-between;
+}
+.footer-content h2 {
+  color: #ffffff;
+  font-size: 32px;
+}
+.footer-content p {
+  color: #e8e8e8;
+  text-align: justify;
+  word-spacing: 5px;
+  line-height: 24px;
+}
+.footer-box {
+  max-width: 400px;
+}
+
+.footer_links {
+  flex-direction: column;
+  align-items: flex-start;
+}
+.footer_links li a {
+  color: #e8e8e8;
+}
+
+.footer-contact {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.egalik {
+  align-items: center;
+}
+.owner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top: 1px solid #ffffff;
+  color: #ffffff;
+}
